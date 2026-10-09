@@ -34,11 +34,10 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:my_first_adhd_app_dev/main.dart';
 
 void main() {
-testWidgets('Happy Productivity app loads',
-(WidgetTester tester) async {
-await tester.pumpWidget(const HappyProductivityApp());
+  testWidgets('Happy Productivity app loads',
+          (WidgetTester tester) async {
+        await tester.pumpWidget(const HappyProductivityApp());
 
-expect(find.byType(HappyProductivityApp), findsOneWidget);
-});
+        expect(find.byType(HappyProductivityApp), findsOneWidget);
+      });
 }
-
