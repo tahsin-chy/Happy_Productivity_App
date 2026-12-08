@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "494937870048",
+    "project_id": "happy-productivity-afc1a",
+    "storage_bucket": "happy-productivity-afc1a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:494937870048:android:5b10f98db8d52bd2ee8a85",
+        "android_client_info": {
+          "package_name": "com.example.my_first_adhd_app_dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "494937870048-vu6mm6th0jdslp68k08bb4bj681j3j19.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMzVZzw5T7GXAjajRoOKWki2aDUweCUYA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "494937870048-vu6mm6th0jdslp68k08bb4bj681j3j19.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

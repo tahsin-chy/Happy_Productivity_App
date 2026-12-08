@@ -54,3 +54,11 @@ app.*.map.json
 
 # Windows local files
 Thumbs.db
+# Firebase private credentials
+**/serviceAccountKey.json
+**/*service-account*.json
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
