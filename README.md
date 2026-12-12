@@ -90,6 +90,7 @@ Install the following tools before running the application:
 - Flutter SDK
 - Dart SDK
 - Android Studio or Visual Studio Code
+- Android Phone (for app develoment)
 - Google Chrome (for web development)
 - Node.js and npm (for backend development)
 
