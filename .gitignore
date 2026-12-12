@@ -62,3 +62,11 @@ Thumbs.db
 *.db
 *.sqlite
 *.sqlite3
+
+# Firebase configuration files
+/lib/firebase_options.dart
+/firebase.json
+
+# Dependency lock file
+/pubspec.lock
+
